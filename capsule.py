@@ -13,3 +13,14 @@
 
 # print(hotdog.__name)
 
+class Example:
+  def __init__(self, value):
+    self.__value = value
+    
+  def example_method(self):
+    return self.__value
+    
+    
+example = Example(10)
+example_value = example.example_method()
+print(example_value)
