@@ -20,7 +20,7 @@ class Example:
   def example_method(self):
     return self.__value
     
-    
+  
 example = Example(10)
 example_value = example.example_method()
 print(example_value)
