@@ -15,9 +15,10 @@ root.geometry("800x500")
 
 
 # Test_Data 적용
+test_data = Test_Data("텍스트", 20, root)
 
-
-
+# create_label 적용
+test_data.create_label()
 
 # 실행
 root.mainloop()
