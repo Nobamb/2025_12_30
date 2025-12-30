@@ -25,3 +25,18 @@ input_password = int(input("비밀번호 입력하세요"))
 check_bank = bank(input_password)
 # 같으면 반환
 print(check_bank)
+
+
+# 이것을 클래스로 바꾼다면 어떻게 될까?
+
+class Create_Bank:
+  def __init__(self, password):
+    # password 지정
+    self.password = password
+  # password에 대해 체크
+  def check_bank(self, check_password):
+    money = 10000000
+    if(self.password == check_password):
+      return money
+    else:
+      return
