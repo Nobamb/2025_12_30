@@ -4,15 +4,15 @@ class Create_Bank:
     # password 지정
     self.password = password
     # money 지정
-    self.money = 10000000
+    self.__money = 10000000
   # password에 대해 체크
   def check_bank(self, check_password):
     if(self.password == check_password):
-      return self.money
+      return self.__money
     else:
       return
   def spent_money(self):
-    self.money -= 100000
+    self.__money -= 100000
     
 # 은행 생성
 bank = Create_Bank(1234)
