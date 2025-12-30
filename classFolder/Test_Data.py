@@ -13,10 +13,10 @@ class Test_Data:
     
   # 메서드 생성(create_label)
   # 메서드를 통해 값을 tkinter로 생성한 창에 적용
-  def create_label(label_text, pady_value, root):
+  def create_label(self):
     # label생성 
-    label = tk.Label(root, label_text)
+    label = tk.Label(self.root, text = self.label_text)
     # 생성된 label 붙이기
-    label.pack(pady_value)
+    label.pack(pady = self.pady_value)
     
   
