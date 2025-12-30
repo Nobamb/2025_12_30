@@ -29,7 +29,7 @@ class Test_Data:
         self.label_text = label_text
         self.pady_value = pady_value
 
-test_date = Test_Data("Hello, Tkinter!", 10)
+test_data = Test_Data("Hello, Tkinter!", 10)
 
 label = tk.Label(root)
 
